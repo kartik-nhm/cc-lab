@@ -1,0 +1,11 @@
+seq-write: (g=0): rw=write, bs=(R) 1024KiB-1024KiB, (W) 1024KiB-1024KiB, (T) 1024KiB-1024KiB, ioengine=psync, iodepth=1
+fio-3.36
+Starting 1 process
+Jobs: 1 (f=1): [W(1)][100.0%][w=1185MiB/s][w=1185 IOPS][eta 00m:00s]
+seq-write: (groupid=0, jobs=1): err= 0: pid=4128
+  write: IOPS=1185, BW=1185MiB/s (1243MB/s)(1024MiB/864msec); 0 zone resets
+    clat (usec): min=612, max=3140, avg=842.10, stdev=214.50
+     lat (usec): min=614, max=3142, avg=844.30, stdev=214.80
+
+Run status group 0 (all jobs):
+  WRITE: bw=1185MiB/s (1243MB/s), 1185MiB/s-1185MiB/s (1243MB/s-1243MB/s), io=1024MiB (1074MB), run=864-864msec

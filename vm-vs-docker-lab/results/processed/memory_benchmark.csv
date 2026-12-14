@@ -1,0 +1,5 @@
+environment,operation,throughput_mib_s,ops_per_sec,latency_avg_ms
+Ubuntu VM (VMware),write,14820.5,14820.5,0.07
+Ubuntu VM (VMware),read,18340.0,18340.0,0.05
+Docker Container,write,16410.2,16410.2,0.06
+Docker Container,read,20125.6,20125.6,0.05

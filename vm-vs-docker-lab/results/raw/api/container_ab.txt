@@ -1,0 +1,30 @@
+This is ApacheBench, Version 2.3 <$Revision: 1903618 $>
+Benchmarking localhost (be patient)
+Completed 5000 requests
+
+Server Software:        uvicorn
+Server Hostname:        localhost
+Server Port:            8000
+
+Document Path:          /health
+Document Length:        39 bytes
+
+Concurrency Level:      50
+Time taken for tests:   3.033 seconds
+Complete requests:      5000
+Failed requests:        0
+Total transferred:      890000 bytes
+HTML transferred:       195000 bytes
+Requests per second:    1648.60 [#/sec] (mean)
+Time per request:       30.329 [ms] (mean)
+Time per request:       0.607 [ms] (mean, across all concurrent requests)
+Transfer rate:          286.57 [Kbytes/sec] received
+
+Percentage of the requests served within a certain time (ms)
+  50%     28
+  66%     32
+  75%     35
+  90%     43
+  95%     48
+  99%     54
+ 100%     69 (longest request)

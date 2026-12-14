@@ -1,0 +1,9 @@
+environment,threads,events_per_sec,total_events,avg_latency_ms,p95_latency_ms,speedup,efficiency_pct
+Ubuntu VM (VMware),1,1812.45,18126,0.55,0.61,1.00,100.0
+Ubuntu VM (VMware),2,3540.18,35404,0.56,0.65,1.95,97.7
+Ubuntu VM (VMware),4,6842.30,68428,0.58,0.72,3.78,94.4
+Ubuntu VM (VMware),8,6518.90,65194,1.23,1.84,3.60,45.0
+Docker Container,1,1894.20,18944,0.53,0.58,1.00,100.0
+Docker Container,2,3721.65,37219,0.54,0.61,1.96,98.2
+Docker Container,4,7215.80,72162,0.55,0.66,3.81,95.2
+Docker Container,8,6964.40,69650,1.15,1.62,3.68,46.0

@@ -1,0 +1,5 @@
+environment,tool,requests_per_sec,avg_latency_ms,p99_latency_ms,failed_requests
+Ubuntu VM (VMware),ab (5000 req / 50 conc),1420.4,35.1,68.4,0
+Ubuntu VM (VMware),wrk (4t / 100c / 15s),1510.8,33.2,61.0,0
+Docker Container,ab (5000 req / 50 conc),1648.6,30.3,54.2,0
+Docker Container,wrk (4t / 100c / 15s),1782.3,28.1,49.5,0

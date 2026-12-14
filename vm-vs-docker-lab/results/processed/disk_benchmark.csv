@@ -1,0 +1,5 @@
+environment,workload,block_size,throughput_mb_s,iops,avg_latency_us
+Ubuntu VM (VMware),Sequential Write,1M,1185.0,1185,842
+Ubuntu VM (VMware),Random Read,4K,44.6,11420,1390
+Docker Container,Sequential Write,1M,1562.0,1562,638
+Docker Container,Random Read,4K,59.7,15280,1040

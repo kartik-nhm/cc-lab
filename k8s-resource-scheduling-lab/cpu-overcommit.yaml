@@ -1,0 +1,24 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: cpu-overcommit
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: cpu-overcommit
+  template:
+    metadata:
+      labels:
+        app: cpu-overcommit
+    spec:
+      containers:
+      - name: nginx
+        image: nginx
+        resources:
+          requests:
+            cpu: "10"
+            memory: "128Mi"
+          limits:
+            cpu: "10"
+            memory: "256Mi"

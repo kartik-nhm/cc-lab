@@ -1,0 +1,3 @@
+environment,boot_type,startup_time_s,disk_footprint_mb
+Ubuntu VM (VMware),Full Guest OS Cold Boot,24.80,18400
+Docker Container,Cold Container Start,0.84,185

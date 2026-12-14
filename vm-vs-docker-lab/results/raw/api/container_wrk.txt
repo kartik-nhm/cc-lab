@@ -1,0 +1,8 @@
+Running 15s test @ http://localhost:8000/health
+  4 threads and 100 connections
+  Thread Stats   Avg      Stdev     Max   +/- Stdev
+    Latency    28.10ms    9.42ms  84.15ms   76.40%
+    Req/Sec   446.80     38.20   540.00     72.10%
+  26734 requests in 15.02s, 4.76MB read
+Requests/sec:   1782.30
+Transfer/sec:    324.65KB
