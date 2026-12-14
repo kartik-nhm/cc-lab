@@ -1,9 +1,24 @@
-# Performance Analysis of Type-1 and Type-2 Hypervisors
+# Cloud Computing Laboratory (`cc-lab`)
 
 [![Course](https://img.shields.io/badge/Course-Cloud%20Computing%20%2F%20Computer%20Networks-blue.svg)](#)
 [![Hypervisors](https://img.shields.io/badge/Hypervisors-Proxmox%20VE%20%7C%20VMware%20Workstation-orange.svg)](#)
-[![Benchmark](https://img.shields.io/badge/Benchmark-Sysbench%20CPU%2020k%20Primes-green.svg)](#)
+[![Containers](https://img.shields.io/badge/Containers-Docker%20%7C%20Kubernetes%20kind-2496ED.svg)](#)
 [![Status](https://img.shields.io/badge/Status-Completed-brightgreen.svg)](#)
+
+---
+
+## Experiments Index
+
+| Experiment | Topic | Key Tools | Directory / Documentation |
+| :--- | :--- | :--- | :--- |
+| **Experiment 1** | Performance Analysis of Type-1 and Type-2 Hypervisors | Proxmox VE, VMware Workstation, `sysbench` | Root directory · [`LAB_REPORT.md`](./LAB_REPORT.md) |
+| **Experiment 2** | Performance Analysis of Virtual Machines and Containers | Ubuntu VM, Docker, `sysbench`, `fio`, `iperf3`, FastAPI, `ab`, `wrk` | [`vm-vs-docker-lab/`](./vm-vs-docker-lab/README.md) · [`LAB_REPORT.md`](./vm-vs-docker-lab/LAB_REPORT.md) |
+| **Experiment 3** | Building a Three-Node Kubernetes Cluster (`kind`) | Docker, `kind`, `kubectl`, NGINX | [`k8s-lab/`](./k8s-lab/README.md) · [`LAB_EXECUTION.md`](./k8s-lab/LAB_EXECUTION.md) |
+| **Experiment 4** | Kubernetes Resource Allocation, Scheduling & Load Balancing | `kind`, `kubectl`, NGINX, NodePort Service | [`k8s-resource-scheduling-lab/`](./k8s-resource-scheduling-lab/README.md) · [`LAB_REPORT.md`](./k8s-resource-scheduling-lab/LAB_REPORT.md) |
+
+---
+
+# Experiment 1 — Performance Analysis of Type-1 and Type-2 Hypervisors
 
 ---
 
@@ -295,12 +310,12 @@ The empirical data demonstrates a clear performance superiority of **Proxmox VE 
 ### Folder Layout
 
 ```
-Cloud_computing/
+cc-lab/
 │
-├── README.md                                  # Main Project & Benchmark Report
-├── LAB_REPORT.md                              # Formal Academic Lab Report Submission
+├── README.md                                  # Repository Index & Experiment 1 Report
+├── LAB_REPORT.md                              # Experiment 1 Academic Lab Report
 │
-├── images/                                    # Screenshots & Generated Charts
+├── images/                                    # Experiment 1 Screenshots & Charts
 │   ├── 1.png                                  # Proxmox VE Sysbench Result Screenshot
 │   ├── 2.png                                  # VMware Workstation Sysbench Result Screenshot
 │   ├── events_per_second_comparison.png       # Throughput Comparison Graph
@@ -308,10 +323,32 @@ Cloud_computing/
 │   ├── total_events_comparison.png            # Total Events Graph
 │   └── overall_performance_dashboard.png      # Multi-panel Dashboard
 │
-└── scripts/                                   # Automation & Plotting Scripts
-    ├── benchmark.sh                           # Sysbench Automation Script
-    ├── generate_plots.py                      # Matplotlib Visualization Generator
-    └── parse_sysbench.py                      # Results Parser & Ratio Calculator
+├── scripts/                                   # Experiment 1 Automation & Plotting Scripts
+│   ├── benchmark.sh                           # Sysbench Automation Script
+│   ├── generate_plots.py                      # Matplotlib Visualization Generator
+│   └── parse_sysbench.py                      # Results Parser & Ratio Calculator
+│
+├── vm-vs-docker-lab/                          # Experiment 2: VM vs Docker Performance Analysis
+│   ├── README.md
+│   ├── LAB_REPORT.md
+│   ├── api/                                   # FastAPI workload service & Dockerfile
+│   ├── docker/                                # Reusable benchmark Dockerfile
+│   ├── graphs/                                # Generated comparison charts
+│   ├── results/                               # Raw & processed CSV benchmark outputs
+│   └── scripts/                               # CPU, memory, disk, API, and plot scripts
+│
+├── k8s-lab/                                   # Experiment 3: 3-Node Kind Kubernetes Cluster
+│   ├── README.md
+│   ├── LAB_EXECUTION.md
+│   └── kind-config.yaml
+│
+└── k8s-resource-scheduling-lab/               # Experiment 4: K8s Scheduling & Load Balancing
+    ├── README.md
+    ├── LAB_REPORT.md
+    ├── deployment.yaml
+    ├── service.yaml
+    ├── cpu-overcommit.yaml
+    └── run_lab.sh
 ```
 
 ### How to Reproduce
