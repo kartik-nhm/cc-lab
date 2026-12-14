@@ -1,6 +1,6 @@
 # Kubernetes Resource Allocation, Scheduling & Load Balancing Lab
 
-This repository directory contains the implementation, Kubernetes manifests, automation scripts, and experimental report for the practical lab **"Analyze Resource Allocation, Scheduling, and Load Balancing in a Three-Node Cluster"** based on [`kubernetes_resource_allocation_scheduling_load_balancing.pdf`](./kubernetes_resource_allocation_scheduling_load_balancing.pdf).
+This repository directory contains the implementation, Kubernetes manifests, automation scripts, and experimental report for the practical lab **"Analyze Resource Allocation, Scheduling, and Load Balancing in a Three-Node Cluster"**.
 
 ## Project Structure
 

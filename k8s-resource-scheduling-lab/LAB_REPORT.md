@@ -1,7 +1,6 @@
 # Kubernetes Practical Experiment Report
 ## Resource Allocation, Scheduling, and Load Balancing in a Three-Node Cluster
 
-**Document Reference**: `kubernetes_resource_allocation_scheduling_load_balancing.pdf`  
 **Execution Date**: 2026-11-03  
 **Cluster Architecture**: 3-Node Kubernetes v1.37.0 Cluster (`kind`)  
 **Workspace Directory**: `k8s-resource-scheduling-lab`

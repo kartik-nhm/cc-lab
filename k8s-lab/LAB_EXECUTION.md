@@ -1,6 +1,5 @@
 # Kubernetes Lab Execution Record
 
-Lab based on: `Kubernetes_Lab_on_Windows_Manual.pdf`  
 Execution Date: 2026-10-27
 
 ---
